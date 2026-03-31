@@ -1,0 +1,26 @@
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Temporary generated images & artifacts
+*.png
+*.jpg
+temp_fb_post_*.png
+tbs.jpg
+
+# Font downloads (optional, as the script handles this, but good to keep out of git)
+kalpurush.ttf
+
+# OS generated files
+.DS_Store
+Thumbs.db
