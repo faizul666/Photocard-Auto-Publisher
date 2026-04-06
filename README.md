@@ -1,4 +1,4 @@
-# 🍌 Nano Banana Photocard Auto-Publisher
+#  Photocard Auto-Publisher
 
 A full-stack, AI-powered content generation pipeline designed specifically to produce thematic photocards featuring **simple Bengali (Bangla) quotes** and automatically publish them seamlessly to a Facebook Page.
 
